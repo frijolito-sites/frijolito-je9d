@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "name": "Frijolito",
+  "tagline": "A test page for a Frijolito branded image",
+  "description": "A one-page test site for Frijolito at frijolito.app, set up to try out a branded image and see how the page looks and reads.",
+  "kind": "Organization",
+  "lang": "en",
+  "theme": {
+    "accent": "#FB7421",
+    "mode": "light",
+    "type": "editorial"
+  },
+  "hero": {
+    "eyebrow": "frijolito.app",
+    "headline": "Testing a Frijolito branded image",
+    "sub": "This page is a simple test. It checks how a branded Frijolito image sits on a one-page site.",
+    "cta": {
+      "label": "",
+      "href": ""
+    }
+  },
+  "sections": [
+    {
+      "type": "text",
+      "title": "What this is",
+      "body": "This is a test page for frijolito.app.\n\nIts only job is to try out a branded image and see how it looks with the page."
+    },
+    {
+      "type": "text",
+      "title": "What happens next",
+      "body": "After the test, the image and wording can be checked against the Frijolito brand kit.\n\nNo other details have been shared yet, so this page stays short."
+    },
+    {
+      "type": "faq",
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Is this the final Frijolito site?",
+          "a": "No. It is a test page for a branded image."
+        },
+        {
+          "q": "Where can I find Frijolito?",
+          "a": "At frijolito.app."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "city": "",
+    "region": "",
+    "postal": "",
+    "country": "",
+    "instagram": ""
+  },
+  "keywords": [
+    "Frijolito",
+    "frijolito.app",
+    "Frijolito app",
+    "Frijolito branded image"
+  ],
+  "site_url": "https://sites.frijolito.app/frijolito-je9d/",
+  "made_by": "SLY"
+}
